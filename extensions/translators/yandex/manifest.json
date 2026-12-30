@@ -1,0 +1,44 @@
+{
+  "id": "yandex",
+  "name": "Yandex Translate",
+  "version": "1.1.0",
+  "description": "Tłumacz Yandex z automatycznym trybem publicznym i opcjonalną obsługą oficjalnego Yandex Cloud API.",
+  "author": "Yandex / TranslateTools",
+  "enabled": true,
+  "priority": 70,
+  "configSchema": [
+    {
+      "id": "api_key",
+      "label": "Klucz API Yandex Cloud (opcjonalnie)",
+      "type": "secret",
+      "placeholder": "AQVN...",
+      "hint": "Opcjonalny klucz API z konsoli Yandex Cloud. Jeśli nie zostanie podany, silnik próbuje użyć darmowego publicznego widgetu."
+    },
+    {
+      "id": "folder_id",
+      "label": "Folder ID (opcjonalnie dla Yandex Cloud)",
+      "type": "text",
+      "placeholder": "b1g...",
+      "hint": "ID katalogu Yandex Cloud (wymagane tylko dla kont organizacyjnych)."
+    }
+  ],
+  "specialization": "Cyrylica & Wschód",
+  "proTip": "Najlepszy do gier tworzonych w Europie Wschodniej i rosyjskojęzycznych forów. W przypadku blokady HTTP 429 na łączu domowym wpisz klucz Yandex Cloud API.",
+  "highlights": [
+    "Dobra jakość dla języków słowiańskich i cyrylicy",
+    "Praca przez darmowy widget lub oficjalne Yandex Cloud API"
+  ],
+  "bestFor": [
+    "Język rosyjski, ukraiński i języki słowiańskie"
+  ],
+  "weaknesses": [
+    "Publiczny widget nakłada agresywne blokady HTTP 429 dla europejskich adresów IP"
+  ],
+  "recommendedUseCases": [
+    "nordic_arabic_slavic",
+    "subtitles_srt_ass"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/yandex/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/yandex/provider.js"
+}

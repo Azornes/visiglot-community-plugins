@@ -1,0 +1,67 @@
+{
+  "id": "ocr_space",
+  "name": "OCR.space Web Engine",
+  "version": "1.0.1",
+  "description": "Darmowe webowe rozpoznawanie znaków OCR.space z obsługą ponad 25 języków",
+  "author": "a9t9",
+  "enabled": true,
+  "priority": 90,
+  "executionType": "scraper",
+  "supportedLanguages": [
+    "en",
+    "pol",
+    "ger",
+    "fre",
+    "jpn",
+    "chs",
+    "cht",
+    "spa",
+    "ita",
+    "kor",
+    "rus",
+    "por",
+    "ara",
+    "ukr",
+    "tur",
+    "cze",
+    "dan",
+    "dut",
+    "fin",
+    "gre",
+    "hun",
+    "nor",
+    "swe"
+  ],
+  "config_schema": [
+    {
+      "id": "api_key",
+      "label": "Klucz API OCR.space (Personal Key)",
+      "type": "secret",
+      "required": false,
+      "placeholder": "K8...",
+      "hint": "Darmowy osobisty klucz API z https://ocr.space/ocrapi/freekey (25 000 zapytań/miesiąc). Pozostaw puste, aby użyć domyślnego klucza demonstracyjnego 'helloworld'."
+    }
+  ],
+  "specialization": "OCR.Space Free Cloud API",
+  "highlights": [
+    "Silnik OCR w chmurze z obsługą ponad 25 języków",
+    "Wsparcie dla darmowego osobistego klucza API (25 000 zapytań/mc)",
+    "Automatyczna orientacja i wstępne odszumianie"
+  ],
+  "proTip": "Zarejestruj darmowy klucz na https://ocr.space/ocrapi/freekey, aby uniknąć limitu 429 współdzielonego klucza demonstracyjnego.",
+  "bestFor": [
+    "Standardowy tekst dialogów i menu gier",
+    "Szybkie rozpoznawanie tekstu w chmurze bez pobierania modeli lokalnych"
+  ],
+  "weaknesses": [
+    "Współdzielony klucz demo często osiąga limit HTTP 429 (wymaga darmowej rejestracji klucza osobistego)"
+  ],
+  "recommendedUseCases": [
+    "inplace_game_hud",
+    "manga_ja",
+    "dark_ui_buttons"
+  ],
+  "type": "ocr",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/ocr/ocr_space/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/ocr/ocr_space/provider.js"
+}

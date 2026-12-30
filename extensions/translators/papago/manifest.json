@@ -1,0 +1,46 @@
+{
+  "id": "papago",
+  "name": "Naver Papago",
+  "version": "1.0.0",
+  "description": "Silnik tłumaczeń firmy Naver (Korea), szczególnie mocny w języku japońskim i koreańskim.",
+  "author": "Naver / DeepTranslator",
+  "enabled": true,
+  "priority": 90,
+  "executionType": "api",
+  "configSchema": [
+    {
+      "id": "client_id",
+      "label": "Naver Cloud Client ID",
+      "type": "text",
+      "placeholder": "Wpisz X-Naver-Client-Id...",
+      "hint": "Publiczny web endpoint Papago zwraca obecnie 404, więc potrzebne są klucze Naver Cloud Platform."
+    },
+    {
+      "id": "client_secret",
+      "label": "Naver Cloud Client Secret",
+      "type": "secret",
+      "placeholder": "Wpisz X-Naver-Client-Secret..."
+    }
+  ],
+  "specialization": "Japoński / Koreański",
+  "proTip": "Mocny w koreańskim i japońskim, dobrze oddaje honoryfikatywę i dialogi z mangi.",
+  "highlights": [
+    "Tłumaczenia w parach Japoński → Polski/Angielski i Koreański → Polski",
+    "Oddaje formy honoryfikatywne (keigo), okrzyki z mangi i slang",
+    "Pobiera sesję web bez klucza API",
+    "Krótki czas odpowiedzi"
+  ],
+  "bestFor": [
+    "Język koreański (Manhwa) i japoński (Manga)"
+  ],
+  "weaknesses": [
+    "Wymaga przetestowania z domowego adresu IP na komputerze użytkownika"
+  ],
+  "recommendedUseCases": [
+    "manga_ja",
+    "manhwa_ko"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/papago/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/papago/provider.js"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pons",
+  "name": "PONS Translator",
+  "version": "1.0.0",
+  "description": "Europejski słownik i tłumacz kontekstowy (języki germańskie, romańskie i słowiańskie).",
+  "author": "PONS / deep-translator",
+  "enabled": true,
+  "priority": 78,
+  "specialization": "Europejski Słownik",
+  "proTip": "Słownikowe tłumaczenie szczególnie mocne w niemieckim, francuskim i hiszpańskim.",
+  "highlights": [
+    "Wysoka dokładność dla par PL-DE, PL-EN i języków romańskich",
+    "Redakcja leksykograficzna oparta na słownikach PONS"
+  ],
+  "bestFor": [
+    "Gry w języku niemieckim, francuskim i hiszpańskim, idiomy europejskie"
+  ],
+  "weaknesses": [
+    "Ograniczona baza dla języków wschodnioazjatyckich (CJK)"
+  ],
+  "recommendedUseCases": [
+    "rpg_items_tech"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/pons/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/pons/provider.js"
+}

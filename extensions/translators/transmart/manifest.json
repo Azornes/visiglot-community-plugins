@@ -1,0 +1,29 @@
+{
+  "id": "transmart",
+  "name": "Tencent TranSmart",
+  "version": "1.0.0",
+  "description": "System tłumaczeń neuronowych Tencent AI Lab do tekstów chińskich i terminologii kultywacji.",
+  "author": "Tencent / pot-desktop",
+  "enabled": true,
+  "priority": 89,
+  "specialization": "Donghua & Xianxia",
+  "proTip": "Darmowa opcja do chińskiej manhuy i donghuy.",
+  "highlights": [
+    "Mocny w terminologii kultywacji (xianxia, wuxia, donghua, dantian, qi)",
+    "Dobrze tłumaczy 4-znakowe przysłowia chińskie (chengyu)",
+    "Zachowuje podmiot w złożonych zdaniach chińskich",
+    "Darmowy endpoint webowy bez rejestracji"
+  ],
+  "bestFor": [
+    "Chińskie komiksy Manhua i nowele Xianxia"
+  ],
+  "weaknesses": [
+    "Niedostępny z IP centrum danych (przetestuj na swoim PC)"
+  ],
+  "recommendedUseCases": [
+    "manhua_zh"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/transmart/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/transmart/provider.js"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "lara",
+  "name": "Lara Translate",
+  "version": "1.0.0",
+  "description": "Szybki silnik neuronowy Lara Translate o wiernym stylu tłumaczenia.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 114,
+  "specialization": "Wierne Tłumaczenie",
+  "proTip": "Warto włączyć, gdy inne translatory za mocno parafrazują zdania.",
+  "highlights": [
+    "Wierne oddanie struktury zdań złożonych",
+    "Krótki czas oczekiwania na odpowiedź"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (24/24 próbki): niezwykle naturalna polszczyzna w RPG, mandze (tsundere/keigo) i manhwie",
+    "Świetny przekład dialogów filmowych EN i FR („1. {\\\\an8}Daj spokój z tymi bzdurami, Miller!”)",
+    "Wzorcowa obsługa japońskiego, koreańskiego, ukraińskiego i arabskiego (RTL)"
+  ],
+  "weaknesses": [
+    "Nieco dłuższe rozwinięcie krótkich przycisków HUD („DODAJ DO LISTY ŻYCZEŃ NA STEAMIE”, 1.88x długości oryginału)"
+  ],
+  "recommendedUseCases": [
+    "manhwa_ko",
+    "subtitles_srt_ass",
+    "rpg_items_tech",
+    "nordic_arabic_slavic"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lara/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lara/provider.js"
+}

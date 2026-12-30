@@ -1,0 +1,29 @@
+{
+  "id": "lingvanex",
+  "name": "Lingvanex",
+  "version": "1.0.0",
+  "description": "Tłumacz neuronowy Lingvanex z automatycznym pobieraniem tokenu sesji.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 112,
+  "specialization": "Szybki Neuronowy",
+  "proTip": "Stabilny zamiennik Google Translate do par europejskich i azjatyckich.",
+  "highlights": [
+    "Automatyczne pobieranie tokenu sesji i stabilny endpoint webowy",
+    "Obsługa języków europejskich i azjatyckich"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (24/24 próbki): 100% skuteczności we wszystkich 24 zadaniach (EN, DE, FR, JA, ZH, KO, RU, UK, AR -> PL)",
+    "Poprawnie zachowuje tagi ASS {\\\\an8}, {\\\\i1} oraz terminologię RPG i Manhua"
+  ],
+  "weaknesses": [
+    "Umiarkowane opóźnienie (~434 ms)"
+  ],
+  "recommendedUseCases": [
+    "manhua_zh",
+    "rpg_items_tech"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lingvanex/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lingvanex/provider.js"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alibaba",
+  "name": "Alibaba Translate",
+  "version": "1.0.0",
+  "description": "Silnik tłumaczeń e-commerce i dokumentacji wielojęzycznej grupy Alibaba.",
+  "author": "Alibaba / pot-desktop",
+  "enabled": true,
+  "priority": 79,
+  "specialization": "E-Commerce & Tech",
+  "proTip": "Radzi sobie z nazwami przedmiotów, materiałów i ekwipunku w grach MMO/RPG.",
+  "highlights": [
+    "Dobry w opisach przedmiotów, ekwipunku w grach i nazwach materiałów"
+  ],
+  "bestFor": [
+    "Nazwy przedmiotów i statystyk"
+  ],
+  "weaknesses": [
+    "Blokada WAF dla IP centrum danych (przetestuj na swoim PC)"
+  ],
+  "recommendedUseCases": [
+    "manhua_zh",
+    "rpg_items_tech"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/alibaba/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/alibaba/provider.js"
+}

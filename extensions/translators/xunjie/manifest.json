@@ -1,0 +1,28 @@
+{
+  "id": "xunjie",
+  "name": "Xunjie Fanyi",
+  "version": "1.0.0",
+  "description": "Szybki silnik OCR i tłumaczeń Xunjie Fanyi z podpisem kryptograficznym.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 108,
+  "specialization": "Chiński & Azjatycki",
+  "proTip": "Dobrze trzyma chińskie znaki uproszczone i tradycyjne w interfejsach oraz grach.",
+  "highlights": [
+    "Wysoka spójność ze znakami chińskimi uproszczonymi i tradycyjnymi",
+    "Szybki chiński serwer brzegowy"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (24/24 próbki): 100% skuteczności na całym 24-próbkowym korpusie (w tym RU, UK, AR, JA, ZH, KO)"
+  ],
+  "weaknesses": [
+    "Wysokie średnie opóźnienie (~1449 ms, p95 2641 ms)",
+    "W chińskim zdaniu Xianxia przetłumaczył „Dantian” dosłownie jako „jamę brzuszną”, a na przycisku Steam użył literówki „LISTA ŻELAŃ”"
+  ],
+  "recommendedUseCases": [
+    "nordic_arabic_slavic"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/xunjie/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/xunjie/provider.js"
+}

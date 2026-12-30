@@ -1,0 +1,28 @@
+{
+  "id": "systran",
+  "name": "SYSTRAN",
+  "version": "1.0.0",
+  "description": "Silnik neuronowy SYSTRAN z automatycznym uwierzytelnianiem sesji OIDC.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 111,
+  "specialization": "Przemysłowy / Tech",
+  "proTip": "Trzyma ścisłą terminologię w instrukcjach i tekstach technicznych (EN/DE/FR).",
+  "highlights": [
+    "Jeden z najstarszych silników tłumaczeń maszynowych",
+    "Dobra obsługa terminologii technicznej i naukowej"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (12/24 próbek): świetna jakość w parach Angielski/Niemiecki/Francuski -> Polski (HUD, UI, RPG, napisy ASS)"
+  ],
+  "weaknesses": [
+    "Darmowy profil demonstracyjny SYSTRAN nie posiada tras dla JA/ZH/KO/RU/UK/AR -> PL (zwraca HTTP 500 Route not found) i ma wysokie opóźnienie (~2092 ms)"
+  ],
+  "recommendedUseCases": [
+    "rpg_items_tech",
+    "subtitles_srt_ass"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/systran/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/systran/provider.js"
+}

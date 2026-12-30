@@ -1,0 +1,44 @@
+{
+  "id": "youdao",
+  "name": "NetEase Youdao",
+  "version": "1.0.1",
+  "description": "Silnik słownikowo-translacyjny NetEase Youdao do fraz azjatyckich i angielskich.",
+  "author": "NetEase / pot-desktop",
+  "enabled": true,
+  "priority": 83,
+  "specialization": "Słownik & Gry",
+  "highlights": [
+    "Często używany przez graczy i fanów anime w Azji",
+    "Słowniki terminologii RPG i ACG"
+  ],
+  "bestFor": [
+    "Terminologia gier mobilnych i RPG"
+  ],
+  "weaknesses": [
+    "Darmowy endpoint demo ma limit zapytań; zalecany własny klucz lub pivot"
+  ],
+  "proTip": "Silnik NetEase znający słownictwo z gier i popkultury ACG.",
+  "recommendedUseCases": [
+    "manhua_zh",
+    "manga_ja"
+  ],
+  "configSchema": [
+    {
+      "id": "app_key",
+      "label": "Youdao App Key (Opcjonalny)",
+      "type": "text",
+      "placeholder": "Wpisz App Key z ai.youdao.com...",
+      "hint": "Opcjonalny klucz aplikacji z platformy Youdao Zhiyun (ai.youdao.com)"
+    },
+    {
+      "id": "app_secret",
+      "label": "Youdao App Secret (Opcjonalny)",
+      "type": "secret",
+      "placeholder": "Wpisz App Secret...",
+      "hint": "Klucz zabezpieczający aplikacji Youdao"
+    }
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/youdao/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/youdao/provider.js"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "baidu",
+  "name": "Baidu Fanyi",
+  "version": "1.0.0",
+  "description": "Chiński silnik tłumaczeń neuronowych Baidu (wspiera API oraz integrację z platformą).",
+  "author": "Baidu / pot-desktop / deep-translator",
+  "enabled": true,
+  "priority": 86,
+  "executionType": "api",
+  "configSchema": [
+    {
+      "id": "app_id",
+      "label": "Baidu Fanyi App ID",
+      "type": "text",
+      "placeholder": "Wpisz App ID z fanyi-api.baidu.com...",
+      "hint": "Opcjonalne: bez oficjalnego App ID/Secret Key endpoint webowy często blokuje zapytania (errno 1022)."
+    },
+    {
+      "id": "secret_key",
+      "label": "Baidu Fanyi Secret Key",
+      "type": "secret",
+      "placeholder": "Wpisz Secret Key..."
+    }
+  ],
+  "specialization": "Chiński Gigant",
+  "proTip": "Dobry do chińskich gier i literatury.",
+  "highlights": [
+    "Duży korpus języka chińskiego",
+    "Rozpoznaje idiomy i pojęcia kulturowe"
+  ],
+  "bestFor": [
+    "Chmurowy silnik OCR dla pisma chińskiego (Hanzi)"
+  ],
+  "weaknesses": [
+    "Wymaga klucza API Baidu AIP"
+  ],
+  "recommendedUseCases": [
+    "manhua_zh"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/baidu/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/baidu/provider.js"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "translatecom",
+  "name": "Translate.com",
+  "version": "1.0.0",
+  "description": "Webowy silnik Translate.com z automatycznym wykrywaniem języka źródłowego.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 115,
+  "specialization": "Web Portal",
+  "highlights": [
+    "Szybka obsługa krótkich fraz",
+    "Wykrywanie języka źródłowego"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (20/24 próbek): niskie opóźnienie (~313 ms) i bardzo dobre tłumaczenie z japońskiego i chińskiego",
+    "Poprawnie zachowuje terminologię „dantian” oraz „Narodzoną Duszę” w chińskim tekście Xianxia"
+  ],
+  "weaknesses": [
+    "W napisach ASS potrafi pominąć spację po numerze paczki, a przy bardzo szybkiej serii 24 zapytań odrzucił 4 próbki"
+  ],
+  "recommendedUseCases": [
+    "manga_ja",
+    "manhua_zh"
+  ],
+  "proTip": "Szybki silnik zapasowy do krótkich fraz i popularnych par europejskich.",
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/translatecom/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/translatecom/provider.js"
+}

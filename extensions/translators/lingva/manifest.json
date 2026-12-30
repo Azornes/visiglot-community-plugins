@@ -1,0 +1,39 @@
+{
+  "id": "lingva",
+  "name": "Lingva Translate",
+  "version": "1.0.0",
+  "description": "Otwarty serwer proxy tłumaczeń Lingva (bezpłatny, bez logowania i bez śledzenia użytkownika).",
+  "author": "TheDavidDelta",
+  "enabled": true,
+  "priority": 90,
+  "configSchema": [
+    {
+      "id": "api_url",
+      "label": "Adres instancji Lingva (opcjonalnie)",
+      "type": "text",
+      "defaultValue": "https://lingva.ml",
+      "urlProtocol": true,
+      "placeholder": "https://lingva.ml",
+      "hint": "Możesz podać własny/lokalny serwer Lingva, gdy publiczna instancja lingva.ml zwraca HTTP 503."
+    }
+  ],
+  "specialization": "Otwarty Proxy",
+  "proTip": "Korzysta z jakości Google Translate przez otwarte proxy bez cookies i telemetrii.",
+  "highlights": [
+    "Darmowy proxy do bazy Google Translate bez cookies i telemetrii",
+    "Brak śledzenia użytkownika"
+  ],
+  "bestFor": [
+    "Ochrona prywatności IP"
+  ],
+  "weaknesses": [
+    "Zależność od dostępności publicznych instancji Lingva"
+  ],
+  "recommendedUseCases": [
+    "subtitles_srt_ass",
+    "dark_ui_buttons"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lingva/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lingva/provider.js"
+}

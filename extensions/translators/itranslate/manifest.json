@@ -1,0 +1,29 @@
+{
+  "id": "itranslate",
+  "name": "iTranslate",
+  "version": "1.0.0",
+  "description": "Popularny europejski silnik tłumaczeń iTranslate z wielojęzycznym słownikiem.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 109,
+  "executionType": "api",
+  "specialization": "Popularny Mobile",
+  "highlights": [
+    "Wysoka dokładność europejskiego korpusu językowego"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (17/24 próbek): niski czas odpowiedzi (~363 ms) i poprawne tłumaczenie ostrzeżeń z RU/UK/DE"
+  ],
+  "weaknesses": [
+    "Krytyczny błąd w napisach ASS: zamienia tag {\\\\an8} na ciąg ukośników {\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\..., a „ambush” tłumaczy jako „kamienicy”!",
+    "Dosłowne kalki w RPG („Krytyczne strajki”, „Dandan”, „przyłączanie kluczy”) oraz brak tłumaczenia wielkich liter „WISHLIST ON STEAM”"
+  ],
+  "proTip": "Zwięźle tłumaczy krótkie frazy, etykiety interfejsu i proste dialogi.",
+  "recommendedUseCases": [
+    "dark_ui_buttons",
+    "subtitles_srt_ass"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/itranslate/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/itranslate/provider.js"
+}

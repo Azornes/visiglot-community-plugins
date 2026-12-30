@@ -1,0 +1,28 @@
+{
+  "id": "cloudtranslation",
+  "name": "CloudTranslation",
+  "version": "1.0.0",
+  "description": "Wielodomenowy silnik tłumaczeń CloudTranslation.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 107,
+  "specialization": "Wielodomenowy",
+  "highlights": [
+    "Dobre wyważenie stylu między językami europejskimi a azjatyckimi"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (7/24 próbek): zadziałał na krótkich zdaniach EN i ZH przed blokadą rate-limit"
+  ],
+  "weaknesses": [
+    "Przetłumaczył „WISHLIST ON STEAM” dosłownie jako „WISHLIST na parze” oraz „元婴 (Nascent Soul)” jako „dziecko juana”",
+    "Blokuje seryjne zapytania kodem 41005 (翻译过于频繁) i przekracza timeout na większości próbek"
+  ],
+  "proTip": "Stabilnie obsługuje partie tekstu w popularnych parach azjatyckich i europejskich.",
+  "recommendedUseCases": [
+    "manhua_zh",
+    "subtitles_srt_ass"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/cloudtranslation/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/cloudtranslation/provider.js"
+}

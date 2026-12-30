@@ -1,0 +1,32 @@
+{
+  "id": "bing",
+  "name": "Bing Translator",
+  "version": "1.0.0",
+  "description": "Oficjalny silnik translacji neuronowej Microsoft Translator z automatycznym pobieraniem tokenów sesyjnych.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 120,
+  "specialization": "Microsoft Neural",
+  "proTip": "Zbliżony do Google Translate, ale pisze nieco bardziej zwięźle i oszczędniej w słowach.",
+  "highlights": [
+    "Sieć neuronowa Microsoftu o poprawnej gramatyce",
+    "Automatyczne odświeżanie tokenów sesyjnych",
+    "Dobry w słownictwie technicznym, grach i interfejsach"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (23/24 próbki): znakomite słownictwo w grach RPG, logach IT i zwięzły HUD („LISTA ŻYCZEŃ NA STEAM”)",
+    "100% zachowania znaczników ASS (1. {\\\\an8}, 2. {\\\\i1}, 3. {\\\\an2})"
+  ],
+  "weaknesses": [
+    "Wymaga sesyjnych ciasteczek Bing i odrzucił 1 z 24 próbek kodem 400"
+  ],
+  "recommendedUseCases": [
+    "ghosting_3d_shadows",
+    "subtitles_srt_ass",
+    "rpg_items_tech",
+    "nordic_arabic_slavic"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/bing/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/bing/provider.js"
+}

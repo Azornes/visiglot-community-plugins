@@ -1,0 +1,31 @@
+{
+  "id": "fallback",
+  "name": "Smart Fallback Pool",
+  "version": "1.0.0",
+  "description": "Kaskadowa pula silników: przełącza na kolejny silnik po błędzie sieci lub przekroczeniu limitu zapytań.",
+  "author": "TranslateTools / Visiglot",
+  "enabled": true,
+  "priority": 95,
+  "specialization": "Kaskadowy Fallback",
+  "highlights": [
+    "Utrzymuje ciągłość tłumaczenia przy awarii pojedynczego dostawcy"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (24/24 próbki): 100% niezawodności we wszystkich 9 językach źródłowych",
+    "100% zachowania tagów ASS {\\\\an8}, {\\\\i1}, kodów błędów IT (ECONNREFUSED) oraz etykiet przycisków"
+  ],
+  "weaknesses": [
+    "Na dłuższych zdaniach wielojęzycznych średnie opóźnienie wzrosło do ~911 ms"
+  ],
+  "recommendedUseCases": [
+    "inplace_game_hud",
+    "manga_ja",
+    "manhwa_ko",
+    "dark_ui_buttons",
+    "ghosting_3d_shadows"
+  ],
+  "proTip": "Na dłuższe sesje z grami lub napisami: gdy jeden dostawca zawiedzie, przełącza ruch na kolejnego.",
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/fallback/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/fallback/provider.js"
+}

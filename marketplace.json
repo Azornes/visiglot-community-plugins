@@ -1,0 +1,203 @@
+{
+  "name": "Visiglot Community Plugins",
+  "plugins": [
+    {
+      "id": "ocr_space",
+      "name": "OCR.space Web Engine",
+      "version": "1.0.1",
+      "author": "a9t9",
+      "category": "ocr",
+      "description": "Darmowe webowe rozpoznawanie znaków OCR.space z obsługą ponad 25 języków",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/ocr/ocr_space/manifest.json"
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba Translate",
+      "version": "1.0.0",
+      "author": "Alibaba / pot-desktop",
+      "category": "translator",
+      "description": "Silnik tłumaczeń e-commerce i dokumentacji wielojęzycznej grupy Alibaba.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/alibaba/manifest.json"
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu Fanyi",
+      "version": "1.0.0",
+      "author": "Baidu / pot-desktop / deep-translator",
+      "category": "translator",
+      "description": "Chiński silnik tłumaczeń neuronowych Baidu (wspiera API oraz integrację z platformą).",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/baidu/manifest.json"
+    },
+    {
+      "id": "bing",
+      "name": "Bing Translator",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Oficjalny silnik translacji neuronowej Microsoft Translator z automatycznym pobieraniem tokenów sesyjnych.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/bing/manifest.json"
+    },
+    {
+      "id": "cambridge",
+      "name": "Cambridge Dictionary",
+      "version": "1.0.0",
+      "author": "Cambridge / pot-desktop",
+      "category": "translator",
+      "description": "Oficjalny słownik definicyjny i translacyjny Cambridge University (angielski -> polski i inne języki).",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/cambridge/manifest.json"
+    },
+    {
+      "id": "cloudtranslation",
+      "name": "CloudTranslation",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Wielodomenowy silnik tłumaczeń CloudTranslation.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/cloudtranslation/manifest.json"
+    },
+    {
+      "id": "fallback",
+      "name": "Smart Fallback Pool",
+      "version": "1.0.0",
+      "author": "TranslateTools / Visiglot",
+      "category": "translator",
+      "description": "Kaskadowa pula silników: przełącza na kolejny silnik po błędzie sieci lub przekroczeniu limitu zapytań.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/fallback/manifest.json"
+    },
+    {
+      "id": "itranslate",
+      "name": "iTranslate",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Popularny europejski silnik tłumaczeń iTranslate z wielojęzycznym słownikiem.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/itranslate/manifest.json"
+    },
+    {
+      "id": "lara",
+      "name": "Lara Translate",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Szybki silnik neuronowy Lara Translate o wiernym stylu tłumaczenia.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lara/manifest.json"
+    },
+    {
+      "id": "linguee",
+      "name": "Linguee Context",
+      "version": "1.0.0",
+      "author": "Linguee / deep-translator",
+      "category": "translator",
+      "description": "Dwujęzyczny słownik korpusowy Linguee. Pokazuje słowa i zwroty w kontekście gotowych tłumaczeń.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/linguee/manifest.json"
+    },
+    {
+      "id": "lingva",
+      "name": "Lingva Translate",
+      "version": "1.0.0",
+      "author": "TheDavidDelta",
+      "category": "translator",
+      "description": "Otwarty serwer proxy tłumaczeń Lingva (bezpłatny, bez logowania i bez śledzenia użytkownika).",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lingva/manifest.json"
+    },
+    {
+      "id": "lingvanex",
+      "name": "Lingvanex",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Tłumacz neuronowy Lingvanex z automatycznym pobieraniem tokenu sesji.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/lingvanex/manifest.json"
+    },
+    {
+      "id": "modernmt",
+      "name": "ModernMT",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Silnik neuronowy ModernMT z weryfikacją podpisu.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/modernmt/manifest.json"
+    },
+    {
+      "id": "papago",
+      "name": "Naver Papago",
+      "version": "1.0.0",
+      "author": "Naver / DeepTranslator",
+      "category": "translator",
+      "description": "Silnik tłumaczeń firmy Naver (Korea), szczególnie mocny w języku japońskim i koreańskim.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/papago/manifest.json"
+    },
+    {
+      "id": "pons",
+      "name": "PONS Translator",
+      "version": "1.0.0",
+      "author": "PONS / deep-translator",
+      "category": "translator",
+      "description": "Europejski słownik i tłumacz kontekstowy (języki germańskie, romańskie i słowiańskie).",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/pons/manifest.json"
+    },
+    {
+      "id": "sogou",
+      "name": "Sogou Fanyi",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Chiński silnik tłumaczeń Tencent Sogou Fanyi z dynamicznymi ciasteczkami sesyjnymi i podpisem MD5.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/sogou/manifest.json"
+    },
+    {
+      "id": "systran",
+      "name": "SYSTRAN",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Silnik neuronowy SYSTRAN z automatycznym uwierzytelnianiem sesji OIDC.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/systran/manifest.json"
+    },
+    {
+      "id": "translatecom",
+      "name": "Translate.com",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Webowy silnik Translate.com z automatycznym wykrywaniem języka źródłowego.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/translatecom/manifest.json"
+    },
+    {
+      "id": "transmart",
+      "name": "Tencent TranSmart",
+      "version": "1.0.0",
+      "author": "Tencent / pot-desktop",
+      "category": "translator",
+      "description": "System tłumaczeń neuronowych Tencent AI Lab do tekstów chińskich i terminologii kultywacji.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/transmart/manifest.json"
+    },
+    {
+      "id": "xunjie",
+      "name": "Xunjie Fanyi",
+      "version": "1.0.0",
+      "author": "Community",
+      "category": "translator",
+      "description": "Szybki silnik OCR i tłumaczeń Xunjie Fanyi z podpisem kryptograficznym.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/xunjie/manifest.json"
+    },
+    {
+      "id": "yandex",
+      "name": "Yandex Translate",
+      "version": "1.1.0",
+      "author": "Yandex / TranslateTools",
+      "category": "translator",
+      "description": "Tłumacz Yandex z automatycznym trybem publicznym i opcjonalną obsługą oficjalnego Yandex Cloud API.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/yandex/manifest.json"
+    },
+    {
+      "id": "youdao",
+      "name": "NetEase Youdao",
+      "version": "1.0.1",
+      "author": "NetEase / pot-desktop",
+      "category": "translator",
+      "description": "Silnik słownikowo-translacyjny NetEase Youdao do fraz azjatyckich i angielskich.",
+      "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/youdao/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "linguee",
+  "name": "Linguee Context",
+  "version": "1.0.0",
+  "description": "Dwujęzyczny słownik korpusowy Linguee. Pokazuje słowa i zwroty w kontekście gotowych tłumaczeń.",
+  "author": "Linguee / deep-translator",
+  "enabled": true,
+  "priority": 77,
+  "specialization": "Słownik Korpusowy",
+  "proTip": "Zamiast samego tłumaczenia pokazuje realne pary zdań z korpusu, pomocne przy idiomach.",
+  "highlights": [
+    "Baza milionów dwujęzycznych zdań z tłumaczeń",
+    "Pokazuje użycie słowa w realnych przykładach"
+  ],
+  "bestFor": [
+    "Sprawdzanie idiomów, zwrotów wielowyrazowych i autentycznych zdań kontekstowych"
+  ],
+  "weaknesses": [
+    "Zwraca pary zdań przykładowych zamiast bezpośredniego tłumaczenia całego tekstu"
+  ],
+  "recommendedUseCases": [
+    "subtitles_srt_ass"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/linguee/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/linguee/provider.js"
+}

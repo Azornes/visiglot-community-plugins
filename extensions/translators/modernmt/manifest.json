@@ -1,0 +1,32 @@
+{
+  "id": "modernmt",
+  "name": "ModernMT",
+  "version": "1.0.0",
+  "description": "Silnik neuronowy ModernMT z weryfikacją podpisu.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 113,
+  "specialization": "Adaptacyjny MT",
+  "proTip": "Neutralny styl i niskie opóźnienie, działa zarówno w UI, jak i dłuższych dialogach.",
+  "highlights": [
+    "Ponad 200 obsługiwanych par językowych",
+    "Sieć neuronowa z adaptacją do kontekstu"
+  ],
+  "bestFor": [
+    "Przetestowany na żywo (24/24 próbki): rewelacyjne opóźnienie (średnio 285 ms, p95 610 ms!)",
+    "Świetnie tłumaczy terminologię kultywacji Xianxia, Murim oraz logi programistyczne IT",
+    "100% zachowania znaczników {\\\\an8}, {\\\\i1} i naturalne skróty UI („Przywróć domyślne skróty klawiszowe”)"
+  ],
+  "weaknesses": [
+    "W pojedynczych idiomach z mangi używa bardziej dosłownych zwrotów"
+  ],
+  "recommendedUseCases": [
+    "inplace_game_hud",
+    "manhua_zh",
+    "dark_ui_buttons",
+    "subtitles_srt_ass"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/modernmt/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/modernmt/provider.js"
+}

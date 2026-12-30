@@ -1,0 +1,27 @@
+{
+  "id": "sogou",
+  "name": "Sogou Fanyi",
+  "version": "1.0.0",
+  "description": "Chiński silnik tłumaczeń Tencent Sogou Fanyi z dynamicznymi ciasteczkami sesyjnymi i podpisem MD5.",
+  "author": "Community",
+  "enabled": true,
+  "priority": 110,
+  "specialization": "Tencent Sogou",
+  "highlights": [
+    "Naturalne brzmienie w parze Chiński → Angielski / Polski",
+    "Z ekosystemu Tencent"
+  ],
+  "bestFor": [
+    "Język chiński"
+  ],
+  "weaknesses": [
+    "Wymaga domowego IP na PC"
+  ],
+  "proTip": "Sprawdza się w chińskim uproszczonym i słownictwie z manhua.",
+  "recommendedUseCases": [
+    "manhua_zh"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/sogou/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/sogou/provider.js"
+}

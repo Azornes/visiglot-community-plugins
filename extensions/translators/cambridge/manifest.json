@@ -1,0 +1,28 @@
+{
+  "id": "cambridge",
+  "name": "Cambridge Dictionary",
+  "version": "1.0.0",
+  "description": "Oficjalny słownik definicyjny i translacyjny Cambridge University (angielski -> polski i inne języki).",
+  "author": "Cambridge / pot-desktop",
+  "enabled": true,
+  "priority": 75,
+  "specialization": "Słownik Akademicki",
+  "proTip": "Do sprawdzania pojedynczych trudnych słów i terminów; jako słownik nie tłumaczy całych zdań.",
+  "highlights": [
+    "Definicje ze słownika Cambridge University Press",
+    "Konkretne odpowiedniki zamiast zgadywania z kontekstu",
+    "Do nauki języka i sprawdzania pojedynczych słówek"
+  ],
+  "bestFor": [
+    "Pojedyncze słowa, rzadkie terminy RPG, zwroty akademickie"
+  ],
+  "weaknesses": [
+    "Nie nadaje się do długich zdań i całych dialogów filmowych"
+  ],
+  "recommendedUseCases": [
+    "rpg_items_tech"
+  ],
+  "type": "translator",
+  "manifestUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/cambridge/manifest.json",
+  "payloadUri": "https://raw.githubusercontent.com/Azornes/visiglot-community-plugins/main/extensions/translators/cambridge/provider.js"
+}
