@@ -1,7 +1,8 @@
 param(
     [string]$VisiglotDir = (Join-Path $PSScriptRoot "..\..\Visiglot"),
     [switch]$Release,
-    [switch]$IncludeExtensions
+    [switch]$IncludeExtensions,
+    [switch]$InstallToAppData
 )
 
 $ErrorActionPreference = "Stop"
@@ -28,13 +29,20 @@ if (-not (Test-Path $dll)) {
     throw "Expected built plugin not found: $dll"
 }
 
+$localAppData = if ($env:LOCALAPPDATA) { $env:LOCALAPPDATA } else { [System.IO.Path]::GetTempPath() }
 New-Item -ItemType Directory -Force -Path $pluginsDst | Out-Null
 Copy-Item -Force $dll (Join-Path $pluginsDst "google_free_translator.dll")
 $sizeKb = [Math]::Round((Get-Item $dll).Length / 1KB, 1)
 Write-Host "Installed google_free_translator.dll ($sizeKb KB) -> $pluginsDst"
 
+if ($InstallToAppData) {
+    $appDataPluginsDst = Join-Path $localAppData "visiglot\plugins"
+    New-Item -ItemType Directory -Force -Path $appDataPluginsDst | Out-Null
+    Copy-Item -Force $dll (Join-Path $appDataPluginsDst "google_free_translator.dll")
+    Write-Host "Installed google_free_translator.dll ($sizeKb KB) -> $appDataPluginsDst"
+}
+
 if ($IncludeExtensions) {
-    $localAppData = if ($env:LOCALAPPDATA) { $env:LOCALAPPDATA } else { [System.IO.Path]::GetTempPath() }
     foreach ($cat in @("ocr", "translators")) {
         $srcDir = Join-Path $repoRoot "extensions\$cat"
         $dstDir = Join-Path $localAppData "visiglot\extensions\$cat"
